@@ -7,7 +7,7 @@
 <h2 align="center">ようこそ! 👋</h2>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Source+Code+Pro&size=19&pause=1200&color=C5A028&center=true&vCenter=true&width=600&lines=Welcome+to+my+little+corner+✦;building+things,+one+commit+at+a+time+(•_-);Let's+build+something+meaningful!+🍣(๑ᵔ⤙ᵔ๑🥢)" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Quicksand&size=19&pause=1200&color=C5A028&center=true&vCenter=true&width=600&lines=Welcome+to+my+little+corner+✦;building+things,+one+commit+at+a+time+(•_-);Let's+build+something+meaningful!+🍣(๑ᵔ⤙ᵔ๑🥢)" />
 </p>
 
 <!--
