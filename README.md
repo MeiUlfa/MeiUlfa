@@ -1,6 +1,6 @@
 <div align="center">
   <div style="display: inline-flex; align-items: center; gap: 8px;">
-    <img src="assets/hime.gif" width="350"/>
+    <img src="assets/hime.gif" width="400"/>
   </div>
 </div>
 
