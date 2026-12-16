@@ -1,13 +1,13 @@
 <div align="center">
   <div style="display: inline-flex; align-items: center; gap: 8px;">
-    <img src="assets/fr.gif" width="320"/>
+    <img src="assets/hime.gif" width="320"/>
   </div>
 </div>
 
 <h1 align="center">ようこそ! 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Source+Code+Pro&size=22&pause=1200&color=B8860B&center=true&vCenter=true&width=600&lines=Welcome+to+my+little+corner+✦;building+things,+one+commit+at+a+time+(•_-);Let's+build+something+meaningful!+🍣(๑ᵔ⤙ᵔ๑🥢)" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Source+Code+Pro&size=19&pause=1200&color=C5A028&center=true&vCenter=true&width=600&lines=Welcome+to+my+little+corner+✦;building+things,+one+commit+at+a+time+(•_-);Let's+build+something+meaningful!+🍣(๑ᵔ⤙ᵔ๑🥢)" />
 </p>
 
 <!--
@@ -27,13 +27,12 @@ Here are some ideas to get you started:
 
 <p align="center">
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white"/>
   <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
   <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white"/>
 </p>
 
 <p align="center">
